@@ -1,3 +1,3 @@
 **Test wiki**
 
-* [Home](https://github.com/Khuuxuanngoc/hello-world/wiki)
+* [Home page 1](https://github.com/Khuuxuanngoc/hello-world/wiki)
